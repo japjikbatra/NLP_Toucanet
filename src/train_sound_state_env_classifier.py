@@ -12,6 +12,8 @@ from typing import Dict, List, Tuple
 
 import numpy as np
 
+import hdbscan
+
 
 ACOUSTIC_COLUMNS = ["Spectral Centroid", "Zero Crossing Rate"]
 NUMERIC_ENV_COLUMNS = ["Temperature", "Windspeed", "Precipitation", "Humidity"]
@@ -911,9 +913,50 @@ def main() -> None:
         X_state_source = acoustic_all_z
         state_source_columns = ACOUSTIC_COLUMNS
 
-    gmm = fit_diag_gmm(X_state_source[train_idx], k=args.k, seed=args.seed)
-    state_prob = gmm_posteriors(X_state_source, gmm)
-    state_id = np.argmax(state_prob, axis=1)
+    #GMM
+    #gmm = fit_diag_gmm(X_state_source[train_idx], k=args.k, seed=args.seed)
+    #state_prob = gmm_posteriors(X_state_source, gmm)
+    #state_id = np.argmax(state_prob, axis=1)
+
+    # HDBSCAN
+    clusterer = hdbscan.HDBSCAN(
+        min_cluster_size=50,
+        min_samples=10,
+        prediction_data=True
+    )
+
+    # Fit ONLY on training data
+    clusterer.fit(X_state_source[train_idx])
+
+    n_samples = X_state_source.shape[0]
+
+    # -------------------------
+    # Soft membership (TRAIN ONLY)
+    # -------------------------
+    train_membership = hdbscan.all_points_membership_vectors(clusterer)
+
+    n_clusters = train_membership.shape[1]
+
+    state_prob = np.zeros((n_samples, n_clusters), dtype=np.float64)
+    state_prob[train_idx] = train_membership
+
+    # -------------------------
+    # Hard labels (TRAIN + PREDICT TEST)
+    # -------------------------
+    state_id = np.full(n_samples, -1, dtype=int)
+
+    # training labels
+    state_id[train_idx] = clusterer.labels_
+
+    # test prediction
+    test_idx = np.setdiff1d(np.arange(n_samples), train_idx)
+
+    if test_idx.size > 0:
+        pred_labels, strengths = hdbscan.approximate_predict(
+            clusterer,
+            X_state_source[test_idx]
+        )
+        state_id[test_idx] = pred_labels
 
     env_train_z, env_med, env_mu, env_sd = fit_standardizer(env_numeric[train_idx])
     env_all_z = apply_standardizer(env_numeric, env_med, env_mu, env_sd)
@@ -947,11 +990,31 @@ def main() -> None:
         "test": classification_metrics(y[test_idx], test_score, threshold),
     }
 
-    state_counts = np.bincount(state_id, minlength=args.k)
-    present_state_counts = np.bincount(state_id[y == 1], minlength=args.k)
-    absent_state_counts = np.bincount(state_id[y == 0], minlength=args.k)
+    #state_counts = np.bincount(state_id, minlength=args.k)
+    #n_clusters = state_prob.shape[1]
+    #state_counts = np.bincount(state_id, minlength=n_clusters)
+
+    #present_state_counts = np.bincount(state_id[y == 1.0].astype(int), minlength=n_clusters) #np.bincount(state_id[y == 1], minlength=args.k)
+    #absent_state_counts = np.bincount(state_id[y == 0.0].astype(int), minlength=n_clusters) #np.bincount(state_id[y == 0], minlength=args.k)
+    
+    n_clusters = state_prob.shape[1]
+
+    valid_mask = state_id >= 0
+
+    state_counts = np.bincount(state_id[valid_mask], minlength=n_clusters)
+
+    present_state_counts = np.bincount(
+        state_id[(y == 1.0) & valid_mask].astype(int),
+        minlength=n_clusters
+    )
+
+    absent_state_counts = np.bincount(
+        state_id[(y == 0.0) & valid_mask].astype(int),
+        minlength=n_clusters
+    )
+
     state_summary = []
-    for s in range(args.k):
+    for s in range(n_clusters):#for s in range(args.k):
         total = int(state_counts[s])
         state_summary.append({
             "state": s,
@@ -963,7 +1026,7 @@ def main() -> None:
         })
 
     feature_names = (
-        [f"sound_state_prob_{i}" for i in range(args.k)]
+        [f"sound_state_prob_{i}" for i in range(state_prob.shape[1])]#[f"sound_state_prob_{i}" for i in range(args.k)]
         + ([f"embedding_pc_{i}" for i in range(embedding_components.shape[1])] if embedding_components is not None else [])
         + NUMERIC_ENV_COLUMNS
         + ["hour_sin", "hour_cos"]
@@ -974,7 +1037,7 @@ def main() -> None:
         feature_names.append(f"{col}=<other>")
 
     summary = {
-        "k_sound_states": int(args.k),
+        "n_clusters_sound_states": int(n_clusters),#"k_sound_states": int(args.k),
         "n_rows": int(len(y)),
         "n_train": int(train_idx.size),
         "n_test": int(test_idx.size),
@@ -1028,9 +1091,9 @@ def main() -> None:
         acoustic_median=acoustic_med,
         acoustic_mean=acoustic_mu,
         acoustic_std=acoustic_sd,
-        gmm_means=gmm["means"],
-        gmm_variances=gmm["variances"],
-        gmm_weights=gmm["weights"],
+        gmm_means=np.array([]), #gmm["means"],
+        gmm_variances=np.array([]), #gmm["variances"],
+        gmm_weights=np.array([]), #gmm["weights"],
         embedding_mean=embedding_mu,
         embedding_std=embedding_sd,
         embedding_projection=embedding_projection,
