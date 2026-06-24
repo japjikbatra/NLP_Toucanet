@@ -166,3 +166,6 @@ python src/weighted_ensemble.py
 
 If you build on this work, cite the repository URL and the commit hash used for
 your analysis.
+
+https://github.com/Tiff-Hu/Bioacoustics 
+fac3f2c6b6ad5604103cdf69b9f3eb0712fdbb7a
