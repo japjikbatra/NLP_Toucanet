@@ -911,9 +911,15 @@ def main() -> None:
         X_state_source = acoustic_all_z
         state_source_columns = ACOUSTIC_COLUMNS
 
-    gmm = fit_diag_gmm(X_state_source[train_idx], k=args.k, seed=args.seed)
-    state_prob = gmm_posteriors(X_state_source, gmm)
-    state_id = np.argmax(state_prob, axis=1)
+    #GMM
+    #gmm = fit_diag_gmm(X_state_source[train_idx], k=args.k, seed=args.seed)
+    #state_prob = gmm_posteriors(X_state_source, gmm)
+    #state_id = np.argmax(state_prob, axis=1)
+
+    #No GMM
+    state_prob = np.zeros((X_state_source.shape[0], args.k), dtype=np.float32)
+    state_prob[:, 0] = 1.0  # dummy constant state
+    state_id = np.zeros(X_state_source.shape[0], dtype=int)
 
     env_train_z, env_med, env_mu, env_sd = fit_standardizer(env_numeric[train_idx])
     env_all_z = apply_standardizer(env_numeric, env_med, env_mu, env_sd)
