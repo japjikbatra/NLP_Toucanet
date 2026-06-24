@@ -1,0 +1,459 @@
+{
+  "k_sound_states": 10,
+  "n_rows": 2174,
+  "n_train": 1739,
+  "n_test": 435,
+  "class_counts": {
+    "human_absent": 2134,
+    "human_present": 40
+  },
+  "state_source_columns": [
+    "embedding_pc_0",
+    "embedding_pc_1",
+    "embedding_pc_2",
+    "embedding_pc_3",
+    "embedding_pc_4",
+    "embedding_pc_5",
+    "embedding_pc_6",
+    "embedding_pc_7",
+    "embedding_pc_8",
+    "embedding_pc_9",
+    "embedding_pc_10",
+    "embedding_pc_11",
+    "embedding_pc_12",
+    "embedding_pc_13",
+    "embedding_pc_14",
+    "embedding_pc_15",
+    "embedding_pc_16",
+    "embedding_pc_17",
+    "embedding_pc_18",
+    "embedding_pc_19",
+    "embedding_pc_20",
+    "embedding_pc_21",
+    "embedding_pc_22",
+    "embedding_pc_23",
+    "embedding_pc_24",
+    "embedding_pc_25",
+    "embedding_pc_26",
+    "embedding_pc_27",
+    "embedding_pc_28",
+    "embedding_pc_29",
+    "embedding_pc_30",
+    "embedding_pc_31"
+  ],
+  "embedding_features": {
+    "used": true,
+    "embedding_dir": "raw_segments_per_clip",
+    "embedding_files_seen": 108855,
+    "rows_after_embedding_join": 108855,
+    "rows_without_embeddings_dropped": 522466,
+    "embedding_dim": 1024,
+    "embedding_value_clip_abs": 10.0,
+    "embedding_reduction": "PCA components fitted on training embeddings, n_components=32",
+    "sequence_group_embedding": "mean and standard deviation of 50 chronological clip embeddings, concatenated before PCA"
+  },
+  "sequence_grouping": {
+    "enabled": true,
+    "group_size": 50,
+    "overlap": 0,
+    "unit": "non-overlapping chronological clip blocks per recorder",
+    "label_rule": "sequence is human-present if any clip in the block has populated Sim Type",
+    "n_input_clips": 108855,
+    "n_sequence_groups": 2174,
+    "n_dropped_remainder_clips": 155,
+    "n_present_input_clips": 786,
+    "n_present_sequence_groups": 40,
+    "n_absent_sequence_groups": 2134,
+    "example_groups": [
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_093627.wav",
+        "last_clip": "audio_moth_1_20250317_100657.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_100700.wav",
+        "last_clip": "audio_moth_1_20250317_101248.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_101251.wav",
+        "last_clip": "audio_moth_1_20250317_103045.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_103057.wav",
+        "last_clip": "audio_moth_1_20250317_103618.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_103624.wav",
+        "last_clip": "audio_moth_1_20250317_104530.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_104603.wav",
+        "last_clip": "audio_moth_1_20250317_105933.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_105948.wav",
+        "last_clip": "audio_moth_1_20250317_111757.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_111800.wav",
+        "last_clip": "audio_moth_1_20250317_112721.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_112727.wav",
+        "last_clip": "audio_moth_1_20250317_114218.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_114221.wav",
+        "last_clip": "audio_moth_1_20250317_120609.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_120639.wav",
+        "last_clip": "audio_moth_1_20250317_122121.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_122133.wav",
+        "last_clip": "audio_moth_1_20250317_124433.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_124436.wav",
+        "last_clip": "audio_moth_1_20250317_130636.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_130651.wav",
+        "last_clip": "audio_moth_1_20250317_133436.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_133445.wav",
+        "last_clip": "audio_moth_1_20250317_134333.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_134336.wav",
+        "last_clip": "audio_moth_1_20250317_140354.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_140403.wav",
+        "last_clip": "audio_moth_1_20250317_141254.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_141257.wav",
+        "last_clip": "audio_moth_1_20250317_143215.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_143218.wav",
+        "last_clip": "audio_moth_1_20250317_144336.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_144339.wav",
+        "last_clip": "audio_moth_1_20250317_145451.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      }
+    ]
+  },
+  "classifier_inputs": {
+    "sound_state_features": "GMM posterior probabilities for k=10 sound states",
+    "embedding_features": "PCA-reduced clip-level audio embeddings from raw_segments_per_clip",
+    "numeric_environmental_columns": [
+      "Temperature",
+      "Windspeed",
+      "Precipitation",
+      "Humidity",
+      "hour_sin",
+      "hour_cos"
+    ],
+    "categorical_environmental_columns": [
+      "Weathercode",
+      "Weather Desc",
+      "Time Of Day"
+    ],
+    "excluded_to_avoid_label_leakage": [
+      "Sim Type",
+      "Sim Relative Time",
+      "Human Activity",
+      "Human Activity Score"
+    ]
+  },
+  "class_balance_handling": {
+    "strategy": "balanced_presence_target",
+    "applied": true,
+    "presence_target": 1200,
+    "before": {
+      "human_absent": 1707,
+      "human_present": 32
+    },
+    "after": {
+      "human_absent": 1200,
+      "human_present": 1200
+    },
+    "human_present_was_upscaled": true,
+    "human_absent_was_downsampled": true
+  },
+  "metrics": {
+    "train": {
+      "threshold": 0.8516558356947049,
+      "accuracy": 0.9626221966647499,
+      "balanced_accuracy": 0.9043003075571178,
+      "precision": 0.3103448275862069,
+      "recall": 0.84375,
+      "specificity": 0.9648506151142355,
+      "f1": 0.45378151260504207,
+      "roc_auc": 0.9789652899824253,
+      "confusion_matrix": {
+        "tn": 1647,
+        "fp": 60,
+        "fn": 5,
+        "tp": 27
+      }
+    },
+    "test": {
+      "threshold": 0.8516558356947049,
+      "accuracy": 0.9724137931034482,
+      "balanced_accuracy": 0.9246194379391101,
+      "precision": 0.3888888888888889,
+      "recall": 0.875,
+      "specificity": 0.9742388758782201,
+      "f1": 0.5384615384615385,
+      "roc_auc": 0.9789227166276346,
+      "confusion_matrix": {
+        "tn": 416,
+        "fp": 11,
+        "fn": 1,
+        "tp": 7
+      }
+    }
+  },
+  "state_summary": [
+    {
+      "state": 0,
+      "n_rows": 67,
+      "occupancy": 0.030818767249310028,
+      "human_present_rate": 0.0,
+      "n_human_present": 0,
+      "n_human_absent": 67
+    },
+    {
+      "state": 1,
+      "n_rows": 192,
+      "occupancy": 0.08831646734130635,
+      "human_present_rate": 0.03125,
+      "n_human_present": 6,
+      "n_human_absent": 186
+    },
+    {
+      "state": 2,
+      "n_rows": 262,
+      "occupancy": 0.12051517939282429,
+      "human_present_rate": 0.0,
+      "n_human_present": 0,
+      "n_human_absent": 262
+    },
+    {
+      "state": 3,
+      "n_rows": 443,
+      "occupancy": 0.20377184912603497,
+      "human_present_rate": 0.024830699774266364,
+      "n_human_present": 11,
+      "n_human_absent": 432
+    },
+    {
+      "state": 4,
+      "n_rows": 324,
+      "occupancy": 0.14903403863845446,
+      "human_present_rate": 0.06172839506172839,
+      "n_human_present": 20,
+      "n_human_absent": 304
+    },
+    {
+      "state": 5,
+      "n_rows": 49,
+      "occupancy": 0.022539098436062558,
+      "human_present_rate": 0.0,
+      "n_human_present": 0,
+      "n_human_absent": 49
+    },
+    {
+      "state": 6,
+      "n_rows": 423,
+      "occupancy": 0.19457221711131556,
+      "human_present_rate": 0.0,
+      "n_human_present": 0,
+      "n_human_absent": 423
+    },
+    {
+      "state": 7,
+      "n_rows": 45,
+      "occupancy": 0.020699172033118676,
+      "human_present_rate": 0.06666666666666667,
+      "n_human_present": 3,
+      "n_human_absent": 42
+    },
+    {
+      "state": 8,
+      "n_rows": 2,
+      "occupancy": 0.0009199632014719411,
+      "human_present_rate": 0.0,
+      "n_human_present": 0,
+      "n_human_absent": 2
+    },
+    {
+      "state": 9,
+      "n_rows": 367,
+      "occupancy": 0.1688132474701012,
+      "human_present_rate": 0.0,
+      "n_human_present": 0,
+      "n_human_absent": 367
+    }
+  ],
+  "data_meta": {
+    "rows_used": 631321,
+    "rows_skipped_missing_acoustics": 0,
+    "label_rule": "Sim Type blank or [] => 0/no human presence; any other value => 1/human presence",
+    "sim_type_counts_top20": [
+      [
+        "[]",
+        620450
+      ],
+      [
+        "['Human Presence on Trail']",
+        8035
+      ],
+      [
+        "['Human Presence on Trail', 'Vehicle']",
+        926
+      ],
+      [
+        "['Human Presence on Trail', 'Gunshot']",
+        836
+      ],
+      [
+        "['Human Presence on Trail', 'Chainsaw']",
+        367
+      ],
+      [
+        "['Human Presence off Trail']",
+        119
+      ],
+      [
+        "['Gunshot']",
+        116
+      ],
+      [
+        "['Vehicle']",
+        101
+      ],
+      [
+        "['Human Presence on Trail', 'Vehicle', 'Chainsaw']",
+        87
+      ],
+      [
+        "['Human Presence on Trail', 'Chainsaw', 'Vehicle']",
+        86
+      ],
+      [
+        "['Human Presence off Trail', 'Chainsaw', 'Gunshot']",
+        67
+      ],
+      [
+        "['Human Presence on Trail', 'Gunshot', 'Chainsaw']",
+        61
+      ],
+      [
+        "['Human Presence on Trail', 'Gunshot', 'Vehicle']",
+        37
+      ],
+      [
+        "['Chainsaw', 'Gunshot']",
+        18
+      ],
+      [
+        "['Human Presence off Trail', 'Chainsaw']",
+        15
+      ]
+    ]
+  },
+  "visualizations": {
+    "class_balance": "outputs/sequence50/visualizations/class_balance.svg",
+    "test_metrics": "outputs/sequence50/visualizations/test_metrics.svg",
+    "confusion_matrix": "outputs/sequence50/visualizations/confusion_matrix.svg",
+    "roc_curve": "outputs/sequence50/visualizations/roc_curve.svg",
+    "state_human_present_rates": "outputs/sequence50/visualizations/state_human_present_rates.svg",
+    "test_score_histogram": "outputs/sequence50/visualizations/test_score_histogram.svg"
+  }
+}

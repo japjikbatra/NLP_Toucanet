@@ -1,0 +1,319 @@
+{
+  "experiment": "chronological 50-clip embedding n-grams",
+  "group_size": 50,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    42
+  ],
+  "block_pca_dim": 32,
+  "clip_pca_dim": 32,
+  "k_embedding_states": 10,
+  "presence_target": 1200,
+  "sequence_meta": {
+    "group_size": 50,
+    "n_sequence_groups": 2174,
+    "n_present_sequence_groups": 40,
+    "n_absent_sequence_groups": 2134,
+    "n_dropped_remainder_clips": 155
+  },
+  "chronology_check": {
+    "n_groups_checked": 2174,
+    "n_chronology_violations": 0,
+    "example_violations": []
+  },
+  "metric_summary": {
+    "baseline_50_logistic": {
+      "roc_auc": {
+        "mean": 0.8889051522248242,
+        "std": 0.060528774353375066,
+        "min": 0.813231850117096,
+        "max": 0.9789227166276346
+      },
+      "pr_auc": {
+        "mean": 0.37018204435570273,
+        "std": 0.15175515072628745,
+        "min": 0.15512614458408644,
+        "max": 0.5660064972564973
+      },
+      "balanced_accuracy": {
+        "mean": 0.7691500780640125,
+        "std": 0.12872307528637514,
+        "min": 0.6109484777517564,
+        "max": 0.9246194379391101
+      },
+      "precision": {
+        "mean": 0.29702051760875287,
+        "std": 0.09204318336911142,
+        "min": 0.14285714285714285,
+        "max": 0.3888888888888889
+      },
+      "recall": {
+        "mean": 0.5625,
+        "std": 0.2592055169165965,
+        "min": 0.25,
+        "max": 0.875
+      },
+      "f1": {
+        "mean": 0.3834122740005093,
+        "std": 0.13460068878393153,
+        "min": 0.18181818181818182,
+        "max": 0.5384615384615385
+      },
+      "accuracy": {
+        "mean": 0.9681992337164752,
+        "std": 0.0057086836880273105,
+        "min": 0.9586206896551724,
+        "max": 0.9747126436781609
+      },
+      "specificity": {
+        "mean": 0.9758001561280251,
+        "std": 0.005271488841884201,
+        "min": 0.9718969555035128,
+        "max": 0.9859484777517564
+      }
+    },
+    "embedding_bigram_only_50_logistic": {
+      "roc_auc": {
+        "mean": 0.8152810304449648,
+        "std": 0.052317814524625535,
+        "min": 0.75,
+        "max": 0.8796838407494145
+      },
+      "pr_auc": {
+        "mean": 0.2276974381877225,
+        "std": 0.11388617783064431,
+        "min": 0.10748869600209293,
+        "max": 0.3743076764652427
+      },
+      "balanced_accuracy": {
+        "mean": 0.7326307572209211,
+        "std": 0.09120911117977117,
+        "min": 0.6074355971896955,
+        "max": 0.8410421545667448
+      },
+      "precision": {
+        "mean": 0.22941123419064594,
+        "std": 0.08220720203808025,
+        "min": 0.11764705882352941,
+        "max": 0.3333333333333333
+      },
+      "recall": {
+        "mean": 0.5,
+        "std": 0.19364916731037085,
+        "min": 0.25,
+        "max": 0.75
+      },
+      "f1": {
+        "mean": 0.3024563694399535,
+        "std": 0.08748790107345054,
+        "min": 0.15999999999999998,
+        "max": 0.4166666666666667
+      },
+      "accuracy": {
+        "mean": 0.956704980842912,
+        "std": 0.016152049799692796,
+        "min": 0.9287356321839081,
+        "max": 0.9747126436781609
+      },
+      "specificity": {
+        "mean": 0.9652615144418423,
+        "std": 0.018524377978614448,
+        "min": 0.9320843091334895,
+        "max": 0.9859484777517564
+      }
+    },
+    "embedding_bigram_transition_50_logistic": {
+      "roc_auc": {
+        "mean": 0.8351385636221703,
+        "std": 0.03998165354908819,
+        "min": 0.7918618266978923,
+        "max": 0.8805620608899297
+      },
+      "pr_auc": {
+        "mean": 0.1261783771047606,
+        "std": 0.05263816564413626,
+        "min": 0.06408948411864637,
+        "max": 0.19845130566004723
+      },
+      "balanced_accuracy": {
+        "mean": 0.6390759172521466,
+        "std": 0.06711140860001472,
+        "min": 0.5437646370023419,
+        "max": 0.7347775175644028
+      },
+      "precision": {
+        "mean": 0.16860171655568076,
+        "std": 0.10325531942697776,
+        "min": 0.058823529411764705,
+        "max": 0.3333333333333333
+      },
+      "recall": {
+        "mean": 0.3125,
+        "std": 0.13110110602126895,
+        "min": 0.125,
+        "max": 0.5
+      },
+      "f1": {
+        "mean": 0.21149505642664534,
+        "std": 0.10686350402659581,
+        "min": 0.07999999999999999,
+        "max": 0.35294117647058826
+      },
+      "accuracy": {
+        "mean": 0.953639846743295,
+        "std": 0.015821481751152253,
+        "min": 0.9356321839080459,
+        "max": 0.9747126436781609
+      },
+      "specificity": {
+        "mean": 0.9656518345042935,
+        "std": 0.015581545604839521,
+        "min": 0.9461358313817331,
+        "max": 0.9859484777517564
+      }
+    },
+    "embedding_ngram_50_logistic": {
+      "roc_auc": {
+        "mean": 0.7716627634660421,
+        "std": 0.0468036317037121,
+        "min": 0.7145784543325527,
+        "max": 0.8471896955503513
+      },
+      "pr_auc": {
+        "mean": 0.07209845354171389,
+        "std": 0.019361610786180067,
+        "min": 0.0412562857013255,
+        "max": 0.09878481499776266
+      },
+      "balanced_accuracy": {
+        "mean": 0.5756733021077283,
+        "std": 0.0675275211964636,
+        "min": 0.4894613583138173,
+        "max": 0.6558840749414521
+      },
+      "precision": {
+        "mean": 0.057611832611832614,
+        "std": 0.03758423923931966,
+        "min": 0.0,
+        "max": 0.1
+      },
+      "recall": {
+        "mean": 0.20833333333333334,
+        "std": 0.1513825177048746,
+        "min": 0.0,
+        "max": 0.375
+      },
+      "f1": {
+        "mean": 0.08851836724108868,
+        "std": 0.058843103520225384,
+        "min": 0.0,
+        "max": 0.15789473684210528
+      },
+      "accuracy": {
+        "mean": 0.9295019157088124,
+        "std": 0.023608497753144202,
+        "min": 0.8988505747126436,
+        "max": 0.960919540229885
+      },
+      "specificity": {
+        "mean": 0.9430132708821234,
+        "std": 0.025895610915177773,
+        "min": 0.9110070257611241,
+        "max": 0.9789227166276346
+      }
+    }
+  },
+  "seed42_feature_meta": {
+    "base_meta": {
+      "n_block_state_features": 10,
+      "n_block_pca_features": 32,
+      "n_env_numeric_features": 6,
+      "n_env_categorical_features": 22,
+      "n_features": 70,
+      "n_positive_groups": 40
+    },
+    "ngram_meta": {
+      "n_train_clips_for_embedding_state_fit": 86950,
+      "n_state_unigram_features": 10,
+      "n_state_bigram_features": 100,
+      "n_state_trigram_features": 1000,
+      "n_continuous_transition_features": 196,
+      "n_ngram_transition_features": 1306,
+      "clip_pca_dim": 32
+    },
+    "base_balance": {
+      "strategy": "balanced_presence_target",
+      "applied": true,
+      "presence_target": 1200,
+      "before": {
+        "human_absent": 1707,
+        "human_present": 32
+      },
+      "after": {
+        "human_absent": 1200,
+        "human_present": 1200
+      },
+      "human_present_was_upscaled": true,
+      "human_absent_was_downsampled": true
+    },
+    "bigram_balance": {
+      "strategy": "balanced_presence_target",
+      "applied": true,
+      "presence_target": 1200,
+      "before": {
+        "human_absent": 1707,
+        "human_present": 32
+      },
+      "after": {
+        "human_absent": 1200,
+        "human_present": 1200
+      },
+      "human_present_was_upscaled": true,
+      "human_absent_was_downsampled": true
+    },
+    "bigram_transition_balance": {
+      "strategy": "balanced_presence_target",
+      "applied": true,
+      "presence_target": 1200,
+      "before": {
+        "human_absent": 1707,
+        "human_present": 32
+      },
+      "after": {
+        "human_absent": 1200,
+        "human_present": 1200
+      },
+      "human_present_was_upscaled": true,
+      "human_absent_was_downsampled": true
+    },
+    "enhanced_balance": {
+      "strategy": "balanced_presence_target",
+      "applied": true,
+      "presence_target": 1200,
+      "before": {
+        "human_absent": 1707,
+        "human_present": 32
+      },
+      "after": {
+        "human_absent": 1200,
+        "human_present": 1200
+      },
+      "human_present_was_upscaled": true,
+      "human_absent_was_downsampled": true
+    },
+    "n_bigram_only_features": 110,
+    "n_bigram_transition_features": 306
+  },
+  "method": [
+    "Clips are sorted by recorder and parsed timestamp, then grouped into non-overlapping 50-clip blocks.",
+    "Each block keeps the ordered clip indices for within-block transition features.",
+    "Clip embeddings are projected to PCA space using training clips only.",
+    "A 10-state diagonal GMM fitted on training clip embeddings assigns each clip an embedding-state token.",
+    "Within each 50-clip block, normalized unigram, bigram, and trigram counts are computed from those ordered tokens.",
+    "Continuous transition features are also computed from adjacent clip PCA embeddings: first differences, second differences, norms, and cosine similarities."
+  ]
+}

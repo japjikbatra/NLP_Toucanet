@@ -1,0 +1,1316 @@
+{
+  "experiment": "sequence concatenation length sweep",
+  "lengths": [
+    10,
+    25,
+    40,
+    50,
+    75,
+    100
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    42
+  ],
+  "pca_dim": 32,
+  "k": 10,
+  "presence_target": 1200,
+  "summary_by_length": [
+    {
+      "length": 10,
+      "n_sequence_groups": 10883,
+      "n_present_sequence_groups": 101,
+      "n_absent_sequence_groups": 10782,
+      "n_dropped_remainder_clips": 25,
+      "roc_auc_mean": 0.9478393630179345,
+      "roc_auc_std": 0.01705671454643393,
+      "roc_auc_min": 0.924095547309833,
+      "roc_auc_max": 0.9666975881261596,
+      "pr_auc_mean": 0.1552987394080325,
+      "pr_auc_std": 0.030538777315886362,
+      "pr_auc_min": 0.13292224336022845,
+      "pr_auc_max": 0.21571134068315234,
+      "balanced_accuracy_mean": 0.6803416821273963,
+      "balanced_accuracy_std": 0.08197045145613509,
+      "balanced_accuracy_min": 0.5455936920222635,
+      "balanced_accuracy_max": 0.7608534322820037,
+      "precision_mean": 0.13160997995051413,
+      "precision_std": 0.03473537233741395,
+      "precision_min": 0.08955223880597014,
+      "precision_max": 0.17543859649122806,
+      "recall_mean": 0.3833333333333333,
+      "recall_std": 0.16931233465600395,
+      "recall_min": 0.1,
+      "recall_max": 0.55,
+      "f1_mean": 0.191912500680104,
+      "f1_std": 0.06423426988749913,
+      "f1_min": 0.0975609756097561,
+      "f1_max": 0.2597402597402597,
+      "accuracy_mean": 0.9718903186274509,
+      "accuracy_std": 0.0061272594945570155,
+      "accuracy_min": 0.9655330882352942,
+      "accuracy_max": 0.9829963235294118,
+      "specificity_mean": 0.9773500309214594,
+      "specificity_std": 0.007271311215996422,
+      "specificity_min": 0.9717068645640075,
+      "specificity_max": 0.9911873840445269,
+      "precision_recall_gap": 0.25172335338281915
+    },
+    {
+      "length": 25,
+      "n_sequence_groups": 4352,
+      "n_present_sequence_groups": 58,
+      "n_absent_sequence_groups": 4294,
+      "n_dropped_remainder_clips": 55,
+      "roc_auc_mean": 0.9027131030914499,
+      "roc_auc_std": 0.03914347833749157,
+      "roc_auc_min": 0.8457508731082655,
+      "roc_auc_max": 0.9438300349243306,
+      "pr_auc_mean": 0.17424683815658923,
+      "pr_auc_std": 0.08282432375899361,
+      "pr_auc_min": 0.0754929793115146,
+      "pr_auc_max": 0.2919572343753868,
+      "balanced_accuracy_mean": 0.6542087052127797,
+      "balanced_accuracy_std": 0.028040192553673095,
+      "balanced_accuracy_min": 0.6191792782305006,
+      "balanced_accuracy_max": 0.6891249514939852,
+      "precision_mean": 0.12633371197610677,
+      "precision_std": 0.05467392392920467,
+      "precision_min": 0.08333333333333333,
+      "precision_max": 0.23076923076923078,
+      "recall_mean": 0.34722222222222215,
+      "recall_std": 0.06273105439242342,
+      "recall_min": 0.25,
+      "recall_max": 0.4166666666666667,
+      "f1_mean": 0.17626763315922256,
+      "f1_std": 0.0413315515869363,
+      "f1_min": 0.13333333333333333,
+      "f1_max": 0.24000000000000002,
+      "accuracy_mean": 0.9527363184079602,
+      "accuracy_std": 0.013689284058568615,
+      "accuracy_min": 0.9402985074626866,
+      "accuracy_max": 0.9781859931113662,
+      "specificity_mean": 0.961195188203337,
+      "specificity_std": 0.014346239160516973,
+      "specificity_min": 0.9487776484284052,
+      "specificity_max": 0.9883585564610011,
+      "precision_recall_gap": 0.2208885102461154
+    },
+    {
+      "length": 40,
+      "n_sequence_groups": 2718,
+      "n_present_sequence_groups": 46,
+      "n_absent_sequence_groups": 2672,
+      "n_dropped_remainder_clips": 135,
+      "roc_auc_mean": 0.9307809682341518,
+      "roc_auc_std": 0.031159248744332277,
+      "roc_auc_min": 0.8793175197669579,
+      "roc_auc_max": 0.9650436953807741,
+      "pr_auc_mean": 0.32696874637591494,
+      "pr_auc_std": 0.1632397023132992,
+      "pr_auc_min": 0.19278125167014057,
+      "pr_auc_max": 0.6024863927182218,
+      "balanced_accuracy_mean": 0.7155638784852268,
+      "balanced_accuracy_std": 0.0920432393468352,
+      "balanced_accuracy_min": 0.5970661672908864,
+      "balanced_accuracy_max": 0.8202247191011236,
+      "precision_mean": 0.19909699137640313,
+      "precision_std": 0.06182049498039392,
+      "precision_min": 0.11764705882352941,
+      "precision_max": 0.3,
+      "recall_mean": 0.46296296296296297,
+      "recall_std": 0.19137793604094536,
+      "recall_min": 0.2222222222222222,
+      "recall_max": 0.6666666666666666,
+      "f1_mean": 0.2735149112788519,
+      "f1_std": 0.08745528463475002,
+      "f1_min": 0.15384615384615383,
+      "f1_max": 0.41379310344827586,
+      "accuracy_mean": 0.9597912829957028,
+      "accuracy_std": 0.011496001151628316,
+      "accuracy_min": 0.9373848987108656,
+      "accuracy_max": 0.9686924493554327,
+      "specificity_mean": 0.9681647940074907,
+      "specificity_std": 0.013241700022220007,
+      "specificity_min": 0.9419475655430711,
+      "specificity_max": 0.9775280898876404,
+      "precision_recall_gap": 0.26386597158655983
+    },
+    {
+      "length": 50,
+      "n_sequence_groups": 2174,
+      "n_present_sequence_groups": 40,
+      "n_absent_sequence_groups": 2134,
+      "n_dropped_remainder_clips": 155,
+      "roc_auc_mean": 0.8889051522248242,
+      "roc_auc_std": 0.060528774353375066,
+      "roc_auc_min": 0.813231850117096,
+      "roc_auc_max": 0.9789227166276346,
+      "pr_auc_mean": 0.37018204435570273,
+      "pr_auc_std": 0.15175515072628745,
+      "pr_auc_min": 0.15512614458408644,
+      "pr_auc_max": 0.5660064972564973,
+      "balanced_accuracy_mean": 0.7691500780640125,
+      "balanced_accuracy_std": 0.12872307528637514,
+      "balanced_accuracy_min": 0.6109484777517564,
+      "balanced_accuracy_max": 0.9246194379391101,
+      "precision_mean": 0.29702051760875287,
+      "precision_std": 0.09204318336911142,
+      "precision_min": 0.14285714285714285,
+      "precision_max": 0.3888888888888889,
+      "recall_mean": 0.5625,
+      "recall_std": 0.2592055169165965,
+      "recall_min": 0.25,
+      "recall_max": 0.875,
+      "f1_mean": 0.3834122740005093,
+      "f1_std": 0.13460068878393153,
+      "f1_min": 0.18181818181818182,
+      "f1_max": 0.5384615384615385,
+      "accuracy_mean": 0.9681992337164752,
+      "accuracy_std": 0.0057086836880273105,
+      "accuracy_min": 0.9586206896551724,
+      "accuracy_max": 0.9747126436781609,
+      "specificity_mean": 0.9758001561280251,
+      "specificity_std": 0.005271488841884201,
+      "specificity_min": 0.9718969555035128,
+      "specificity_max": 0.9859484777517564,
+      "precision_recall_gap": 0.26547948239124713
+    },
+    {
+      "length": 75,
+      "n_sequence_groups": 1449,
+      "n_present_sequence_groups": 34,
+      "n_absent_sequence_groups": 1415,
+      "n_dropped_remainder_clips": 180,
+      "roc_auc_mean": 0.9003028773346795,
+      "roc_auc_std": 0.048282052444935684,
+      "roc_auc_min": 0.8273599192327108,
+      "roc_auc_max": 0.9459868753154972,
+      "pr_auc_mean": 0.3456054093958712,
+      "pr_auc_std": 0.12826358067504193,
+      "pr_auc_min": 0.1867430843305064,
+      "pr_auc_max": 0.5485726782102048,
+      "balanced_accuracy_mean": 0.6522379269729093,
+      "balanced_accuracy_std": 0.08132433734119479,
+      "balanced_accuracy_min": 0.5555275113579,
+      "balanced_accuracy_max": 0.7592125189298333,
+      "precision_mean": 0.27181210602263234,
+      "precision_std": 0.20176776680904907,
+      "precision_min": 0.1,
+      "precision_max": 0.6666666666666666,
+      "recall_mean": 0.3333333333333333,
+      "recall_std": 0.17300859166271382,
+      "recall_min": 0.14285714285714285,
+      "recall_max": 0.5714285714285714,
+      "f1_mean": 0.26637218990160166,
+      "f1_std": 0.108814455446494,
+      "f1_min": 0.11764705882352941,
+      "f1_max": 0.4,
+      "accuracy_mean": 0.9557471264367816,
+      "accuracy_std": 0.014370114758650103,
+      "accuracy_min": 0.9379310344827586,
+      "accuracy_max": 0.9793103448275862,
+      "specificity_mean": 0.9711425206124852,
+      "specificity_std": 0.017080947038207304,
+      "specificity_min": 0.9469964664310954,
+      "specificity_max": 0.9964664310954063,
+      "precision_recall_gap": 0.06152122731070098
+    },
+    {
+      "length": 100,
+      "n_sequence_groups": 1086,
+      "n_present_sequence_groups": 36,
+      "n_absent_sequence_groups": 1050,
+      "n_dropped_remainder_clips": 255,
+      "roc_auc_mean": 0.8319727891156462,
+      "roc_auc_std": 0.12859410230911855,
+      "roc_auc_min": 0.6258503401360545,
+      "roc_auc_max": 0.9537414965986395,
+      "pr_auc_mean": 0.29084875946275734,
+      "pr_auc_std": 0.18466504607831927,
+      "pr_auc_min": 0.06955036336022313,
+      "pr_auc_max": 0.5281965417746045,
+      "balanced_accuracy_mean": 0.6321428571428572,
+      "balanced_accuracy_std": 0.14030053586074356,
+      "balanced_accuracy_min": 0.46904761904761905,
+      "balanced_accuracy_max": 0.8261904761904761,
+      "precision_mean": 0.2157407407407407,
+      "precision_std": 0.22278863001183755,
+      "precision_min": 0.0,
+      "precision_max": 0.6,
+      "recall_mean": 0.3095238095238095,
+      "recall_std": 0.27725574529542163,
+      "recall_min": 0.0,
+      "recall_max": 0.7142857142857143,
+      "f1_mean": 0.23771929824561402,
+      "f1_std": 0.20735550765741273,
+      "f1_min": 0.0,
+      "f1_max": 0.5,
+      "accuracy_mean": 0.93394777265745,
+      "accuracy_std": 0.02174542349515994,
+      "accuracy_min": 0.9078341013824884,
+      "accuracy_max": 0.9723502304147466,
+      "specificity_mean": 0.9547619047619048,
+      "specificity_std": 0.01922536117922511,
+      "specificity_min": 0.9380952380952381,
+      "specificity_max": 0.9904761904761905,
+      "precision_recall_gap": 0.09378306878306877
+    }
+  ],
+  "sequence_meta_by_length": {
+    "10": {
+      "enabled": true,
+      "group_size": 10,
+      "overlap": 0,
+      "unit": "non-overlapping chronological clip blocks per recorder",
+      "label_rule": "sequence is human-present if any clip in the block has populated Sim Type",
+      "n_input_clips": 108855,
+      "n_sequence_groups": 10883,
+      "n_dropped_remainder_clips": 25,
+      "n_present_input_clips": 786,
+      "n_present_sequence_groups": 101,
+      "n_absent_sequence_groups": 10782,
+      "example_groups": [
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_093627.wav",
+          "last_clip": "audio_moth_1_20250317_095142.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_095154.wav",
+          "last_clip": "audio_moth_1_20250317_095548.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_095636.wav",
+          "last_clip": "audio_moth_1_20250317_100448.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100451.wav",
+          "last_clip": "audio_moth_1_20250317_100615.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100618.wav",
+          "last_clip": "audio_moth_1_20250317_100657.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100700.wav",
+          "last_clip": "audio_moth_1_20250317_100736.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100739.wav",
+          "last_clip": "audio_moth_1_20250317_100830.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100836.wav",
+          "last_clip": "audio_moth_1_20250317_100903.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100909.wav",
+          "last_clip": "audio_moth_1_20250317_101021.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_101024.wav",
+          "last_clip": "audio_moth_1_20250317_101248.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_101251.wav",
+          "last_clip": "audio_moth_1_20250317_101348.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_101351.wav",
+          "last_clip": "audio_moth_1_20250317_101448.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_101509.wav",
+          "last_clip": "audio_moth_1_20250317_102009.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_102012.wav",
+          "last_clip": "audio_moth_1_20250317_102639.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_102803.wav",
+          "last_clip": "audio_moth_1_20250317_103045.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103057.wav",
+          "last_clip": "audio_moth_1_20250317_103215.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103227.wav",
+          "last_clip": "audio_moth_1_20250317_103315.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103318.wav",
+          "last_clip": "audio_moth_1_20250317_103400.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103406.wav",
+          "last_clip": "audio_moth_1_20250317_103512.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103515.wav",
+          "last_clip": "audio_moth_1_20250317_103618.wav",
+          "n_clips": 10,
+          "n_present_clips": 0,
+          "human_present": false
+        }
+      ]
+    },
+    "25": {
+      "enabled": true,
+      "group_size": 25,
+      "overlap": 0,
+      "unit": "non-overlapping chronological clip blocks per recorder",
+      "label_rule": "sequence is human-present if any clip in the block has populated Sim Type",
+      "n_input_clips": 108855,
+      "n_sequence_groups": 4352,
+      "n_dropped_remainder_clips": 55,
+      "n_present_input_clips": 786,
+      "n_present_sequence_groups": 58,
+      "n_absent_sequence_groups": 4294,
+      "example_groups": [
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_093627.wav",
+          "last_clip": "audio_moth_1_20250317_100136.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100145.wav",
+          "last_clip": "audio_moth_1_20250317_100657.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100700.wav",
+          "last_clip": "audio_moth_1_20250317_100848.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100851.wav",
+          "last_clip": "audio_moth_1_20250317_101248.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_101251.wav",
+          "last_clip": "audio_moth_1_20250317_101830.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_101900.wav",
+          "last_clip": "audio_moth_1_20250317_103045.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103057.wav",
+          "last_clip": "audio_moth_1_20250317_103345.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103348.wav",
+          "last_clip": "audio_moth_1_20250317_103618.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103624.wav",
+          "last_clip": "audio_moth_1_20250317_104006.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_104021.wav",
+          "last_clip": "audio_moth_1_20250317_104530.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_104603.wav",
+          "last_clip": "audio_moth_1_20250317_105000.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_105006.wav",
+          "last_clip": "audio_moth_1_20250317_105933.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_105948.wav",
+          "last_clip": "audio_moth_1_20250317_110751.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_110830.wav",
+          "last_clip": "audio_moth_1_20250317_111757.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_111800.wav",
+          "last_clip": "audio_moth_1_20250317_112042.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_112106.wav",
+          "last_clip": "audio_moth_1_20250317_112721.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_112727.wav",
+          "last_clip": "audio_moth_1_20250317_113709.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_113712.wav",
+          "last_clip": "audio_moth_1_20250317_114218.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_114221.wav",
+          "last_clip": "audio_moth_1_20250317_114721.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_114724.wav",
+          "last_clip": "audio_moth_1_20250317_120609.wav",
+          "n_clips": 25,
+          "n_present_clips": 0,
+          "human_present": false
+        }
+      ]
+    },
+    "40": {
+      "enabled": true,
+      "group_size": 40,
+      "overlap": 0,
+      "unit": "non-overlapping chronological clip blocks per recorder",
+      "label_rule": "sequence is human-present if any clip in the block has populated Sim Type",
+      "n_input_clips": 108855,
+      "n_sequence_groups": 2718,
+      "n_dropped_remainder_clips": 135,
+      "n_present_input_clips": 786,
+      "n_present_sequence_groups": 46,
+      "n_absent_sequence_groups": 2672,
+      "example_groups": [
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_093627.wav",
+          "last_clip": "audio_moth_1_20250317_100615.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100618.wav",
+          "last_clip": "audio_moth_1_20250317_100903.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100909.wav",
+          "last_clip": "audio_moth_1_20250317_101448.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_101509.wav",
+          "last_clip": "audio_moth_1_20250317_103215.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103227.wav",
+          "last_clip": "audio_moth_1_20250317_103618.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103624.wav",
+          "last_clip": "audio_moth_1_20250317_104242.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_104245.wav",
+          "last_clip": "audio_moth_1_20250317_105045.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_105051.wav",
+          "last_clip": "audio_moth_1_20250317_110327.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_110403.wav",
+          "last_clip": "audio_moth_1_20250317_111833.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_111839.wav",
+          "last_clip": "audio_moth_1_20250317_112721.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_112727.wav",
+          "last_clip": "audio_moth_1_20250317_114027.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_114054.wav",
+          "last_clip": "audio_moth_1_20250317_114745.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_114748.wav",
+          "last_clip": "audio_moth_1_20250317_120909.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_120915.wav",
+          "last_clip": "audio_moth_1_20250317_122451.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_122539.wav",
+          "last_clip": "audio_moth_1_20250317_124433.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_124436.wav",
+          "last_clip": "audio_moth_1_20250317_125709.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_130251.wav",
+          "last_clip": "audio_moth_1_20250317_132239.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_132242.wav",
+          "last_clip": "audio_moth_1_20250317_134009.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_134033.wav",
+          "last_clip": "audio_moth_1_20250317_134609.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_134645.wav",
+          "last_clip": "audio_moth_1_20250317_140354.wav",
+          "n_clips": 40,
+          "n_present_clips": 0,
+          "human_present": false
+        }
+      ]
+    },
+    "50": {
+      "enabled": true,
+      "group_size": 50,
+      "overlap": 0,
+      "unit": "non-overlapping chronological clip blocks per recorder",
+      "label_rule": "sequence is human-present if any clip in the block has populated Sim Type",
+      "n_input_clips": 108855,
+      "n_sequence_groups": 2174,
+      "n_dropped_remainder_clips": 155,
+      "n_present_input_clips": 786,
+      "n_present_sequence_groups": 40,
+      "n_absent_sequence_groups": 2134,
+      "example_groups": [
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_093627.wav",
+          "last_clip": "audio_moth_1_20250317_100657.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100700.wav",
+          "last_clip": "audio_moth_1_20250317_101248.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_101251.wav",
+          "last_clip": "audio_moth_1_20250317_103045.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103057.wav",
+          "last_clip": "audio_moth_1_20250317_103618.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103624.wav",
+          "last_clip": "audio_moth_1_20250317_104530.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_104603.wav",
+          "last_clip": "audio_moth_1_20250317_105933.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_105948.wav",
+          "last_clip": "audio_moth_1_20250317_111757.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_111800.wav",
+          "last_clip": "audio_moth_1_20250317_112721.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_112727.wav",
+          "last_clip": "audio_moth_1_20250317_114218.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_114221.wav",
+          "last_clip": "audio_moth_1_20250317_120609.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_120639.wav",
+          "last_clip": "audio_moth_1_20250317_122121.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_122133.wav",
+          "last_clip": "audio_moth_1_20250317_124433.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_124436.wav",
+          "last_clip": "audio_moth_1_20250317_130636.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_130651.wav",
+          "last_clip": "audio_moth_1_20250317_133436.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_133445.wav",
+          "last_clip": "audio_moth_1_20250317_134333.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_134336.wav",
+          "last_clip": "audio_moth_1_20250317_140354.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_140403.wav",
+          "last_clip": "audio_moth_1_20250317_141254.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_141257.wav",
+          "last_clip": "audio_moth_1_20250317_143215.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_143218.wav",
+          "last_clip": "audio_moth_1_20250317_144336.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_144339.wav",
+          "last_clip": "audio_moth_1_20250317_145451.wav",
+          "n_clips": 50,
+          "n_present_clips": 0,
+          "human_present": false
+        }
+      ]
+    },
+    "75": {
+      "enabled": true,
+      "group_size": 75,
+      "overlap": 0,
+      "unit": "non-overlapping chronological clip blocks per recorder",
+      "label_rule": "sequence is human-present if any clip in the block has populated Sim Type",
+      "n_input_clips": 108855,
+      "n_sequence_groups": 1449,
+      "n_dropped_remainder_clips": 180,
+      "n_present_input_clips": 786,
+      "n_present_sequence_groups": 34,
+      "n_absent_sequence_groups": 1415,
+      "example_groups": [
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_093627.wav",
+          "last_clip": "audio_moth_1_20250317_100848.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_100851.wav",
+          "last_clip": "audio_moth_1_20250317_103045.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103057.wav",
+          "last_clip": "audio_moth_1_20250317_104006.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_104021.wav",
+          "last_clip": "audio_moth_1_20250317_105933.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_105948.wav",
+          "last_clip": "audio_moth_1_20250317_112042.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_112106.wav",
+          "last_clip": "audio_moth_1_20250317_114218.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_114221.wav",
+          "last_clip": "audio_moth_1_20250317_120927.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_120930.wav",
+          "last_clip": "audio_moth_1_20250317_124433.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_124436.wav",
+          "last_clip": "audio_moth_1_20250317_131909.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_132045.wav",
+          "last_clip": "audio_moth_1_20250317_134333.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_134336.wav",
+          "last_clip": "audio_moth_1_20250317_140715.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_140724.wav",
+          "last_clip": "audio_moth_1_20250317_143215.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_143218.wav",
+          "last_clip": "audio_moth_1_20250317_145109.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_145112.wav",
+          "last_clip": "audio_moth_1_20250317_151124.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_151127.wav",
+          "last_clip": "audio_moth_1_20250317_151933.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_151936.wav",
+          "last_clip": "audio_moth_1_20250317_154445.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_154454.wav",
+          "last_clip": "audio_moth_1_20250317_155348.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_155354.wav",
+          "last_clip": "audio_moth_1_20250317_160212.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_160221.wav",
+          "last_clip": "audio_moth_1_20250317_162236.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_162239.wav",
+          "last_clip": "audio_moth_1_20250317_175345.wav",
+          "n_clips": 75,
+          "n_present_clips": 0,
+          "human_present": false
+        }
+      ]
+    },
+    "100": {
+      "enabled": true,
+      "group_size": 100,
+      "overlap": 0,
+      "unit": "non-overlapping chronological clip blocks per recorder",
+      "label_rule": "sequence is human-present if any clip in the block has populated Sim Type",
+      "n_input_clips": 108855,
+      "n_sequence_groups": 1086,
+      "n_dropped_remainder_clips": 255,
+      "n_present_input_clips": 786,
+      "n_present_sequence_groups": 36,
+      "n_absent_sequence_groups": 1050,
+      "example_groups": [
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_093627.wav",
+          "last_clip": "audio_moth_1_20250317_101248.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_101251.wav",
+          "last_clip": "audio_moth_1_20250317_103618.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_103624.wav",
+          "last_clip": "audio_moth_1_20250317_105933.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_105948.wav",
+          "last_clip": "audio_moth_1_20250317_112721.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_112727.wav",
+          "last_clip": "audio_moth_1_20250317_120609.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_120639.wav",
+          "last_clip": "audio_moth_1_20250317_124433.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_124436.wav",
+          "last_clip": "audio_moth_1_20250317_133436.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_133445.wav",
+          "last_clip": "audio_moth_1_20250317_140354.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_140403.wav",
+          "last_clip": "audio_moth_1_20250317_143215.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_143218.wav",
+          "last_clip": "audio_moth_1_20250317_145451.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_145454.wav",
+          "last_clip": "audio_moth_1_20250317_151633.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_151636.wav",
+          "last_clip": "audio_moth_1_20250317_154445.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_154454.wav",
+          "last_clip": "audio_moth_1_20250317_155630.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_155633.wav",
+          "last_clip": "audio_moth_1_20250317_161239.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_161242.wav",
+          "last_clip": "audio_moth_1_20250317_175345.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_175348.wav",
+          "last_clip": "audio_moth_1_20250317_184103.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_184106.wav",
+          "last_clip": "audio_moth_1_20250317_184727.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_184736.wav",
+          "last_clip": "audio_moth_1_20250317_185512.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_185515.wav",
+          "last_clip": "audio_moth_1_20250317_190206.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        },
+        {
+          "recorder": "Audio_Moth_1",
+          "first_clip": "audio_moth_1_20250317_190209.wav",
+          "last_clip": "audio_moth_1_20250317_190848.wav",
+          "n_clips": 100,
+          "n_present_clips": 0,
+          "human_present": false
+        }
+      ]
+    }
+  }
+}

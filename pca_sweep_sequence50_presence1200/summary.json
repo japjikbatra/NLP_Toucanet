@@ -1,0 +1,328 @@
+{
+  "experiment": "50-clip sequence PCA dimension sweep",
+  "pca_dims": [
+    32,
+    64,
+    128
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    42
+  ],
+  "k": 10,
+  "group_size": 50,
+  "presence_target": 1200,
+  "sequence_meta": {
+    "enabled": true,
+    "group_size": 50,
+    "overlap": 0,
+    "unit": "non-overlapping chronological clip blocks per recorder",
+    "label_rule": "sequence is human-present if any clip in the block has populated Sim Type",
+    "n_input_clips": 108855,
+    "n_sequence_groups": 2174,
+    "n_dropped_remainder_clips": 155,
+    "n_present_input_clips": 786,
+    "n_present_sequence_groups": 40,
+    "n_absent_sequence_groups": 2134,
+    "example_groups": [
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_093627.wav",
+        "last_clip": "audio_moth_1_20250317_100657.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_100700.wav",
+        "last_clip": "audio_moth_1_20250317_101248.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_101251.wav",
+        "last_clip": "audio_moth_1_20250317_103045.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_103057.wav",
+        "last_clip": "audio_moth_1_20250317_103618.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_103624.wav",
+        "last_clip": "audio_moth_1_20250317_104530.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_104603.wav",
+        "last_clip": "audio_moth_1_20250317_105933.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_105948.wav",
+        "last_clip": "audio_moth_1_20250317_111757.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_111800.wav",
+        "last_clip": "audio_moth_1_20250317_112721.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_112727.wav",
+        "last_clip": "audio_moth_1_20250317_114218.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_114221.wav",
+        "last_clip": "audio_moth_1_20250317_120609.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_120639.wav",
+        "last_clip": "audio_moth_1_20250317_122121.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_122133.wav",
+        "last_clip": "audio_moth_1_20250317_124433.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_124436.wav",
+        "last_clip": "audio_moth_1_20250317_130636.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_130651.wav",
+        "last_clip": "audio_moth_1_20250317_133436.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_133445.wav",
+        "last_clip": "audio_moth_1_20250317_134333.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_134336.wav",
+        "last_clip": "audio_moth_1_20250317_140354.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_140403.wav",
+        "last_clip": "audio_moth_1_20250317_141254.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_141257.wav",
+        "last_clip": "audio_moth_1_20250317_143215.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_143218.wav",
+        "last_clip": "audio_moth_1_20250317_144336.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      },
+      {
+        "recorder": "Audio_Moth_1",
+        "first_clip": "audio_moth_1_20250317_144339.wav",
+        "last_clip": "audio_moth_1_20250317_145451.wav",
+        "n_clips": 50,
+        "n_present_clips": 0,
+        "human_present": false
+      }
+    ]
+  },
+  "metric_summary": {
+    "32": {
+      "roc_auc": {
+        "mean": 0.8889051522248242,
+        "std": 0.060528774353375066,
+        "min": 0.813231850117096,
+        "max": 0.9789227166276346
+      },
+      "balanced_accuracy": {
+        "mean": 0.7691500780640125,
+        "std": 0.12872307528637514,
+        "min": 0.6109484777517564,
+        "max": 0.9246194379391101
+      },
+      "precision": {
+        "mean": 0.29702051760875287,
+        "std": 0.09204318336911142,
+        "min": 0.14285714285714285,
+        "max": 0.3888888888888889
+      },
+      "recall": {
+        "mean": 0.5625,
+        "std": 0.2592055169165965,
+        "min": 0.25,
+        "max": 0.875
+      },
+      "f1": {
+        "mean": 0.3834122740005093,
+        "std": 0.13460068878393153,
+        "min": 0.18181818181818182,
+        "max": 0.5384615384615385
+      },
+      "accuracy": {
+        "mean": 0.9681992337164752,
+        "std": 0.0057086836880273105,
+        "min": 0.9586206896551724,
+        "max": 0.9747126436781609
+      },
+      "specificity": {
+        "mean": 0.9758001561280251,
+        "std": 0.005271488841884201,
+        "min": 0.9718969555035128,
+        "max": 0.9859484777517564
+      }
+    },
+    "64": {
+      "roc_auc": {
+        "mean": 0.8822209211553474,
+        "std": 0.0483975236226404,
+        "min": 0.8123536299765808,
+        "max": 0.9297423887587822
+      },
+      "balanced_accuracy": {
+        "mean": 0.7080161982825918,
+        "std": 0.09594688080947694,
+        "min": 0.6121194379391101,
+        "max": 0.865632318501171
+      },
+      "precision": {
+        "mean": 0.2733516483516484,
+        "std": 0.10495600183270785,
+        "min": 0.15384615384615385,
+        "max": 0.42857142857142855
+      },
+      "recall": {
+        "mean": 0.4375,
+        "std": 0.18957188610128875,
+        "min": 0.25,
+        "max": 0.75
+      },
+      "f1": {
+        "mean": 0.33614718614718614,
+        "std": 0.13487547762333127,
+        "min": 0.1904761904761905,
+        "max": 0.5454545454545454
+      },
+      "accuracy": {
+        "mean": 0.9685823754789272,
+        "std": 0.005935606660854291,
+        "min": 0.960919540229885,
+        "max": 0.9770114942528736
+      },
+      "specificity": {
+        "mean": 0.9785323965651834,
+        "std": 0.002737810759836097,
+        "min": 0.9742388758782201,
+        "max": 0.9812646370023419
+      }
+    },
+    "128": {
+      "roc_auc": {
+        "mean": 0.7785909445745512,
+        "std": 0.04871203762075873,
+        "min": 0.7280444964871194,
+        "max": 0.8688524590163934
+      },
+      "balanced_accuracy": {
+        "mean": 0.6455161982825915,
+        "std": 0.06589886121144227,
+        "min": 0.5507903981264637,
+        "max": 0.7382903981264637
+      },
+      "precision": {
+        "mean": 0.21251803751803752,
+        "std": 0.08031095475149207,
+        "min": 0.09090909090909091,
+        "max": 0.3
+      },
+      "recall": {
+        "mean": 0.3125,
+        "std": 0.13110110602126895,
+        "min": 0.125,
+        "max": 0.5
+      },
+      "f1": {
+        "mean": 0.2521265284423179,
+        "std": 0.0973010380760664,
+        "min": 0.10526315789473685,
+        "max": 0.36363636363636365
+      },
+      "accuracy": {
+        "mean": 0.9662835249042147,
+        "std": 0.0040257243023949915,
+        "min": 0.960919540229885,
+        "max": 0.9724137931034482
+      },
+      "specificity": {
+        "mean": 0.9785323965651834,
+        "std": 0.0027378107598360966,
+        "min": 0.9765807962529274,
+        "max": 0.9836065573770492
+      }
+    }
+  }
+}

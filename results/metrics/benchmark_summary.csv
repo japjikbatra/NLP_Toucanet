@@ -1,0 +1,6 @@
+model,roc_auc_mean,pr_auc_mean,balanced_accuracy_mean,precision_mean,recall_mean,f1_mean,notes
+50-clip logistic,0.888905,0.370182,0.769150,0.297021,0.562500,0.383412,Baseline chronological sequence model
+50-clip gradient boosting,0.936573,0.309277,0.718238,0.295344,0.458333,0.349245,Custom NumPy gradient-boosted trees
+mean multi-scale ensemble,0.954089,0.312794,0.698770,0.282890,0.416667,0.325490,Mean of sequence and clip-level component probabilities
+fixed weighted ensemble,0.959358,0.396687,0.797473,0.284305,0.625000,0.389445,Fixed logistic gradient-boosting random-forest and 75-clip blend
+train-selected weight grid,0.956138,0.385957,0.729240,0.297711,0.479167,0.366076,Weights selected on balanced training folds then evaluated on held-out data

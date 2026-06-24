@@ -1,0 +1,27 @@
+{
+  "Weathercode": {
+    "3": 0,
+    "0": 1,
+    "51": 2,
+    "1": 3,
+    "2": 4,
+    "55": 5,
+    "61": 6
+  },
+  "Weather Desc": {
+    "Overcast": 0,
+    "Clear sky": 1,
+    "Light drizzle": 2,
+    "Mainly clear": 3,
+    "Partly cloudy": 4,
+    "Dense drizzle": 5,
+    "Slight rain": 6
+  },
+  "Time Of Day": {
+    "night": 0,
+    "morning": 1,
+    "afternoon": 2,
+    "dawn": 3,
+    "evening": 4
+  }
+}
